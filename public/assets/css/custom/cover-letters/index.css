@@ -1,0 +1,663 @@
+/*
+===========================================
+COVER LETTERS INDEX PAGE STYLES
+===========================================
+
+TABLE OF CONTENTS:
+1. Statistics Section
+2. Filter Section
+3. Cover Letter Cards
+4. Empty State
+5. Responsive Design
+
+===========================================
+*/
+
+/* ===========================================
+   1. STATISTICS SECTION
+   =========================================== */
+
+.stat-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1;
+}
+
+.stat-label {
+    color: #6c757d;
+    font-weight: 500;
+    margin: 0;
+}
+
+.stat-change {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* ===========================================
+   2. FILTER SECTION
+   =========================================== */
+
+.filter-tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #6c757d;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.tab-item:hover {
+    color: #495057;
+    background: #e9ecef;
+    text-decoration: none;
+}
+
+.tab-item.active {
+    background: #007bff;
+    color: white;
+}
+
+.tab-item .badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: inherit;
+    margin-left: 8px;
+    font-size: 0.75rem;
+}
+
+.filter-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.view-controls {
+    display: flex;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.view-btn {
+    background: white;
+    border: none;
+    padding: 8px 12px;
+    color: #6c757d;
+    transition: all 0.2s ease;
+}
+
+.view-btn:hover {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+.view-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+/* ===========================================
+   3. COVER LETTER CARDS
+   =========================================== */
+
+.cover-letters-container {
+    padding: 40px 0;
+}
+
+.cover-letters-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.cover-letter-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    overflow: hidden;
+}
+
+.cover-letter-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.cover-letter-header {
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.cover-letter-checkbox {
+    margin-top: 5px;
+}
+
+.cover-letter-thumbnail {
+    position: relative;
+}
+
+.cover-letter-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+.word-count {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: white;
+    border-radius: 12px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    color: #6c757d;
+}
+
+.cover-letter-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.cover-letter-title a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.cover-letter-title a:hover {
+    color: #007bff;
+}
+
+.cover-letter-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.company-name, .position-name {
+    color: #6c757d;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+}
+
+.cover-letter-stats {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.cover-letter-content {
+    padding: 0 20px 15px;
+}
+
+.cover-letter-summary {
+    color: #6c757d;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin: 0 0 15px 0;
+}
+
+.cover-letter-keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.keyword-tag {
+    background: #f8f9fa;
+    color: #495057;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.keyword-tag.more {
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+.cover-letter-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cover-letter-badges {
+    display: flex;
+    gap: 8px;
+}
+
+.cover-letter-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.badge-draft {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-sent {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-archived {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.badge-template {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.cover-letter-time {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #6c757d;
+    font-size: 0.75rem;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    padding: 8px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+/* ===========================================
+   4. EMPTY STATE
+   =========================================== */
+
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.empty-illustration {
+    font-size: 5rem;
+    color: #dee2e6;
+    margin-bottom: 30px;
+}
+
+.empty-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.empty-description {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.empty-actions .btn {
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-weight: 600;
+}
+
+.empty-features {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-item i {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.feature-item h6 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* ===========================================
+   5. PAGINATION
+   =========================================== */
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #dee2e6;
+}
+
+.pagination-info {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+/* ===========================================
+   6. RESPONSIVE DESIGN
+   =========================================== */
+
+@media (max-width: 768px) {
+    .cover-letters-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .filter-controls {
+        justify-content: center;
+        margin-top: 20px;
+    }
+    
+    .filter-tabs {
+        justify-content: center;
+    }
+    
+    .stat-card {
+        text-align: center;
+    }
+    
+    .pagination-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+    
+    .cover-letter-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .cover-letter-stats {
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+@media (max-width: 576px) {
+    .empty-illustration {
+        font-size: 3rem;
+    }
+    
+    .empty-title {
+        font-size: 1.5rem;
+    }
+}
+
+/*
+===========================================
+CREATE & EDIT COVER LETTERS STYLES
+===========================================
+*/
+
+:root {
+    --primary-color: #3b82f6;
+    --primary-dark: #2563eb;
+    --secondary-color: #64748b;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+    --light-bg: #f8fafc;
+    --border-color: #e2e8f0;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+    --border-radius: 8px;
+}
+
+.create-header, .edit-header {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
+    color: white;
+    padding: 3rem 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.create-header::before, .edit-header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+    opacity: 0.3;
+}
+
+.header-content {
+    position: relative;
+    z-index: 2;
+}
+
+.create-content, .edit-content {
+    padding: 3rem 0;
+}
+
+.form-section {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+.breadcrumb-custom {
+    background: var(--light-bg);
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.breadcrumb-custom .breadcrumb {
+    background: none;
+    padding: 0;
+    margin: 0;
+}
+
+.breadcrumb-custom .breadcrumb-item a {
+    color: var(--text-secondary);
+    text-decoration: none;
+}
+
+.breadcrumb-custom .breadcrumb-item a:hover {
+    color: var(--primary-color);
+}
+
+.breadcrumb-custom .breadcrumb-item.active {
+    color: var(--text-primary);
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.btn-create, .btn-save {
+    background: var(--primary-color);
+    color: white;
+    border: 2px solid var(--primary-color);
+    padding: 0.75rem 2rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.btn-create:hover, .btn-save:hover {
+    background: var(--primary-dark);
+    color: white;
+    transform: translateY(-1px);
+}
+
+.btn-cancel {
+    background: var(--secondary-color);
+    color: white;
+    border: 2px solid var(--secondary-color);
+    padding: 0.75rem 2rem;
+    border-radius: var(--border-radius);
+    font-weight: 600;
+    transition: var(--transition);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    text-decoration: none;
+}
+
+.btn-cancel:hover {
+    background: #475569;
+    color: white;
+    transform: translateY(-1px);
+}
+
+.loading-spinner {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: white;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.ai-tools {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.ai-tools .btn {
+    font-size: 0.875rem;
+    padding: 0.375rem 0.75rem;
+}
+
+.content-stats {
+    font-size: 0.875rem;
+}
+
+.ai-preview {
+    margin-top: 1rem;
+}
+
+.ai-preview .border {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.preview-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    font-family: 'Times New Roman', serif;
+    line-height: 1.6;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+@media (max-width: 768px) {
+    .create-header, .edit-header {
+        padding: 2rem 0;
+    }
+    
+    .form-section {
+        padding: 1.5rem;
+    }
+    
+    .ai-tools {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .ai-tools .btn {
+        width: 100%;
+        margin-bottom: 0.25rem;
+    }
+}

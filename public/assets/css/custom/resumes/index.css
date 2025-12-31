@@ -1,0 +1,567 @@
+/*
+===========================================
+RESUME INDEX PAGE STYLES
+===========================================
+
+TABLE OF CONTENTS:
+1. Hero Section
+2. Statistics Section
+3. Filter Section
+4. Resume Cards
+5. Empty State
+6. Modals
+7. Responsive Design
+
+===========================================
+*/
+
+/* ===========================================
+   1. HERO SECTION
+   =========================================== */
+
+.resumes-hero {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.resumes-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.1);
+}
+
+.resumes-hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.min-vh-50 {
+    min-height: 50vh;
+}
+
+.hero-actions .btn {
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.search-container {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    padding: 30px;
+    backdrop-filter: blur(10px);
+}
+
+.search-input-group {
+    position: relative;
+}
+
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #6c757d;
+    z-index: 3;
+}
+
+.search-input {
+    padding-left: 45px;
+    border-radius: 10px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.btn-search {
+    background: #28a745;
+    border: none;
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+/* ===========================================
+   2. STATISTICS SECTION
+   =========================================== */
+
+.stat-card {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #f0f0f0;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #2c3e50;
+    line-height: 1;
+}
+
+.stat-label {
+    color: #6c757d;
+    font-weight: 500;
+    margin: 0;
+}
+
+.stat-change {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+/* ===========================================
+   3. FILTER SECTION
+   =========================================== */
+
+.filter-tabs {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.tab-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 25px;
+    text-decoration: none;
+    color: #6c757d;
+    background: #f8f9fa;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.tab-item:hover {
+    color: #495057;
+    background: #e9ecef;
+    text-decoration: none;
+}
+
+.tab-item.active {
+    background: #007bff;
+    color: white;
+}
+
+.tab-item .badge {
+    background: rgba(255, 255, 255, 0.2);
+    color: inherit;
+    margin-left: 8px;
+    font-size: 0.75rem;
+}
+
+.filter-controls {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-end;
+}
+
+.view-controls {
+    display: flex;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.view-btn {
+    background: white;
+    border: none;
+    padding: 8px 12px;
+    color: #6c757d;
+    transition: all 0.2s ease;
+}
+
+.view-btn:hover {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+.view-btn.active {
+    background: #007bff;
+    color: white;
+}
+
+/* ===========================================
+   4. RESUME CARDS
+   =========================================== */
+
+.resumes-container {
+    padding: 40px 0;
+}
+
+.resumes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 25px;
+}
+
+.resume-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid #f0f0f0;
+    overflow: hidden;
+}
+
+.resume-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.resume-header {
+    padding: 20px;
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.resume-checkbox {
+    margin-top: 5px;
+}
+
+.resume-thumbnail {
+    position: relative;
+}
+
+.resume-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 24px;
+}
+
+.ats-score {
+    position: absolute;
+    top: -8px;
+    right: -8px;
+    background: white;
+    border-radius: 12px;
+    padding: 4px 8px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.ats-success { color: #28a745; }
+.ats-warning { color: #ffc107; }
+.ats-danger { color: #dc3545; }
+
+.resume-title {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+}
+
+.resume-title a {
+    color: #2c3e50;
+    text-decoration: none;
+}
+
+.resume-title a:hover {
+    color: #007bff;
+}
+
+.resume-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.resume-name, .resume-email {
+    color: #6c757d;
+    font-size: 0.875rem;
+    display: flex;
+    align-items: center;
+}
+
+.resume-stats {
+    display: flex;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+.resume-content {
+    padding: 0 20px 15px;
+}
+
+.resume-summary {
+    color: #6c757d;
+    font-size: 0.875rem;
+    line-height: 1.5;
+    margin: 0 0 15px 0;
+}
+
+.resume-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.skill-tag {
+    background: #f8f9fa;
+    color: #495057;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.skill-tag.more {
+    background: #e9ecef;
+    color: #6c757d;
+}
+
+.resume-footer {
+    padding: 15px 20px;
+    border-top: 1px solid #f0f0f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.resume-badges {
+    display: flex;
+    gap: 8px;
+}
+
+.resume-badge {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.badge-draft {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.badge-active {
+    background: #d1ecf1;
+    color: #0c5460;
+}
+
+.badge-public {
+    background: #d4edda;
+    color: #155724;
+}
+
+.badge-featured {
+    background: #ffeaa7;
+    color: #d63031;
+}
+
+.resume-time {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #6c757d;
+    font-size: 0.75rem;
+}
+
+.action-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    padding: 8px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+/* ===========================================
+   5. EMPTY STATE
+   =========================================== */
+
+.empty-state {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.empty-illustration {
+    font-size: 5rem;
+    color: #dee2e6;
+    margin-bottom: 30px;
+}
+
+.empty-title {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.empty-description {
+    color: #6c757d;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.empty-actions .btn {
+    border-radius: 25px;
+    padding: 12px 25px;
+    font-weight: 600;
+}
+
+.empty-features {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-item i {
+    font-size: 2rem;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.feature-item h6 {
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+/* ===========================================
+   6. MODALS
+   =========================================== */
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.resume-preview-container {
+    min-height: 500px;
+    background: #f8f9fa;
+}
+
+/* ===========================================
+   7. PAGINATION
+   =========================================== */
+
+.pagination-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #dee2e6;
+}
+
+.pagination-info {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+/* ===========================================
+   8. RESPONSIVE DESIGN
+   =========================================== */
+
+@media (max-width: 768px) {
+    .resumes-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .filter-controls {
+        justify-content: center;
+        margin-top: 20px;
+    }
+    
+    .filter-tabs {
+        justify-content: center;
+    }
+    
+    .hero-actions .btn {
+        display: block;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    
+    .search-container {
+        padding: 20px;
+    }
+    
+    .stat-card {
+        text-align: center;
+    }
+    
+    .pagination-wrapper {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 576px) {
+    .resume-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .resume-stats {
+        justify-content: space-between;
+        width: 100%;
+    }
+    
+    .empty-illustration {
+        font-size: 3rem;
+    }
+    
+    .empty-title {
+        font-size: 1.5rem;
+    }
+}

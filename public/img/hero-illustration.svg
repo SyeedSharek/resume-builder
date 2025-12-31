@@ -1,0 +1,55 @@
+<svg width="500" height="400" viewBox="0 0 500 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="500" height="400" fill="url(#gradient1)"/>
+  
+  <!-- Laptop -->
+  <rect x="150" y="180" width="200" height="120" rx="8" fill="#2D3748"/>
+  <rect x="160" y="190" width="180" height="100" rx="4" fill="#4A5568"/>
+  <rect x="165" y="195" width="170" height="90" fill="#E2E8F0"/>
+  
+  <!-- Resume on screen -->
+  <rect x="175" y="205" width="60" height="70" fill="white" stroke="#CBD5E0"/>
+  <rect x="180" y="210" width="50" height="3" fill="#667EEA"/>
+  <rect x="180" y="218" width="35" height="2" fill="#A0AEC0"/>
+  <rect x="180" y="224" width="40" height="2" fill="#A0AEC0"/>
+  <rect x="180" y="230" width="30" height="2" fill="#A0AEC0"/>
+  
+  <!-- AI Brain -->
+  <circle cx="300" cy="120" r="40" fill="url(#gradient2)"/>
+  <circle cx="290" cy="110" r="8" fill="white" opacity="0.8"/>
+  <circle cx="310" cy="110" r="8" fill="white" opacity="0.8"/>
+  <circle cx="300" cy="130" r="12" fill="white" opacity="0.6"/>
+  
+  <!-- Floating elements -->
+  <circle cx="100" cy="80" r="20" fill="url(#gradient3)" opacity="0.7"/>
+  <rect x="380" y="60" width="30" height="30" rx="6" fill="url(#gradient4)" opacity="0.7"/>
+  <polygon points="80,300 100,280 120,300 100,320" fill="url(#gradient5)" opacity="0.7"/>
+  
+  <!-- Connection lines -->
+  <path d="M260 120 L200 160" stroke="#667EEA" stroke-width="2" opacity="0.5"/>
+  <path d="M340 120 L380 90" stroke="#667EEA" stroke-width="2" opacity="0.5"/>
+  <path d="M280 160 L120 300" stroke="#667EEA" stroke-width="2" opacity="0.5"/>
+  
+  <defs>
+    <linearGradient id="gradient1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.1"/>
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:0.1"/>
+    </linearGradient>
+    <linearGradient id="gradient2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+    <linearGradient id="gradient3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+    <linearGradient id="gradient4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="gradient5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+</svg>

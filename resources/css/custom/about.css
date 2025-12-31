@@ -1,0 +1,36 @@
+/* ===================================== */
+/* ABOUT PAGE STYLES */
+/* ===================================== */
+
+/* Hero Section */
+.about-hero-section {
+    min-height: 60vh;
+}
+@media (max-width: 991.98px) {
+    .about-hero-section {
+        min-height: unset;
+    }
+}
+
+/* Statistics Cards */
+.about-stat-card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.about-stat-card:hover {
+    transform: translateY(-2px);
+}
+
+/* General Card Hover Effects */
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Background Opacity Utility */
+.bg-opacity-10 {
+    background-color: rgba(var(--bs-primary-rgb), 0.1) !important;
+}

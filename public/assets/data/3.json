@@ -1,0 +1,302 @@
+{
+    "personal_info": {
+        "name": "Sarah Martinez",
+        "title": "Head of Marketing & Brand Strategy",
+        "summary": "Results-driven marketing executive with 12+ years of experience building global brands, driving customer acquisition, and leading high-performing marketing teams. Proven track record of scaling companies from startup to IPO with expertise in digital marketing, brand positioning, and data-driven growth strategies.",
+        "profile_image": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&h=150&fit=crop&crop=face",
+        "contact": {
+            "email": "sarah.martinez@marketingpro.com",
+            "phone": "+1 (555) 234-5678",
+            "location": "Los Angeles, CA",
+            "linkedin": "linkedin.com/in/sarah-martinez-marketing",
+            "twitter": "twitter.com/sarahmarketspro",
+            "website": "www.sarahmartinez.marketing",
+            "portfolio": "portfolio.sarahmartinez.marketing"
+        }
+    },
+    "experience": [
+        {
+            "id": 1,
+            "job_title": "Head of Marketing & Brand Strategy",
+            "company": "TechFlow Dynamics",
+            "location": "Los Angeles, CA",
+            "start_date": "2022",
+            "end_date": "Present",
+            "current": true,
+            "achievements": [
+                "Led company through successful $150M Series C funding round with strategic brand positioning",
+                "Increased brand awareness by 340% and generated $50M+ in pipeline through integrated campaigns",
+                "Built and scaled marketing team from 8 to 35 professionals across 6 specialized functions",
+                "Launched global expansion strategy resulting in 200% international revenue growth",
+                "Implemented marketing automation platform reducing CAC by 45% while improving lead quality",
+                "Established thought leadership program generating 2M+ monthly impressions and 500+ inbound leads"
+            ]
+        },
+        {
+            "id": 2,
+            "job_title": "Senior Marketing Director",
+            "company": "GrowthTech Solutions",
+            "location": "San Francisco, CA",
+            "start_date": "2019",
+            "end_date": "2022",
+            "current": false,
+            "achievements": [
+                "Drove 400% revenue growth from $10M to $50M ARR through strategic marketing initiatives",
+                "Launched award-winning product marketing campaigns resulting in 85% market share increase",
+                "Built comprehensive content marketing strategy generating 10M+ organic impressions monthly",
+                "Established strategic partnerships with industry leaders driving $15M+ in co-marketing revenue",
+                "Led successful IPO marketing campaign valued at $2.5B with 300% oversubscription"
+            ]
+        },
+        {
+            "id": 3,
+            "job_title": "Marketing Manager - Growth & Acquisition",
+            "company": "Digital Innovations Inc",
+            "location": "Austin, TX",
+            "start_date": "2017",
+            "end_date": "2019",
+            "current": false,
+            "achievements": [
+                "Scaled customer acquisition from 1K to 50K monthly active users through multi-channel campaigns",
+                "Optimized conversion funnel increasing trial-to-paid conversion rate by 180%",
+                "Launched influencer marketing program generating 500% ROI and 25M+ social impressions",
+                "Developed customer segmentation strategy improving email marketing performance by 220%",
+                "Created data-driven attribution model providing clear ROI visibility across all marketing channels"
+            ]
+        },
+        {
+            "id": 4,
+            "job_title": "Digital Marketing Specialist",
+            "company": "BrandForward Agency",
+            "location": "Chicago, IL",
+            "start_date": "2014",
+            "end_date": "2017",
+            "current": false,
+            "achievements": [
+                "Managed $5M+ annual ad spend across Google, Facebook, and LinkedIn for 20+ B2B clients",
+                "Developed comprehensive social media strategies increasing client engagement by 300%",
+                "Created conversion-optimized landing pages improving client lead generation by 150%",
+                "Implemented marketing analytics framework providing actionable insights for campaign optimization",
+                "Led cross-functional teams delivering integrated campaigns for Fortune 500 clients"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "degree": "Master of Business Administration (MBA)",
+            "institution": "Northwestern Kellogg School of Management",
+            "start_date": "2012",
+            "end_date": "2014",
+            "gpa": "3.85",
+            "honors": "Dean's List",
+            "specialization": "Marketing & Strategy",
+            "activities": ["Marketing Club President", "Case Competition Winner", "Startup Incubator Mentor"]
+        },
+        {
+            "id": 2,
+            "degree": "Bachelor of Science in Marketing",
+            "institution": "University of Texas at Austin",
+            "start_date": "2008",
+            "end_date": "2012",
+            "gpa": "3.9",
+            "honors": "Summa Cum Laude",
+            "activities": ["American Marketing Association VP", "Dean's Scholar Program", "Marketing Research Team Lead"]
+        }
+    ],
+    "skills": {
+        "marketing_strategy": [
+            {"name": "Brand Strategy", "proficiency": 95},
+            {"name": "Growth Marketing", "proficiency": 92},
+            {"name": "Customer Acquisition", "proficiency": 90},
+            {"name": "Product Marketing", "proficiency": 88},
+            {"name": "Content Strategy", "proficiency": 90},
+            {"name": "Market Research", "proficiency": 85},
+            {"name": "Competitive Analysis", "proficiency": 88}
+        ],
+        "digital_marketing": [
+            {"name": "Google Ads", "proficiency": 90},
+            {"name": "Facebook/Meta Ads", "proficiency": 88},
+            {"name": "LinkedIn Advertising", "proficiency": 85},
+            {"name": "SEO/SEM", "proficiency": 82},
+            {"name": "Email Marketing", "proficiency": 90},
+            {"name": "Marketing Automation", "proficiency": 88},
+            {"name": "Social Media Marketing", "proficiency": 85}
+        ],
+        "analytics_tools": [
+            {"name": "Google Analytics", "proficiency": 92},
+            {"name": "HubSpot", "proficiency": 90},
+            {"name": "Salesforce", "proficiency": 85},
+            {"name": "Tableau", "proficiency": 80},
+            {"name": "Mixpanel", "proficiency": 78},
+            {"name": "Amplitude", "proficiency": 75}
+        ],
+        "creative_tools": [
+            {"name": "Adobe Creative Suite", "proficiency": 80},
+            {"name": "Canva", "proficiency": 85},
+            {"name": "Figma", "proficiency": 75},
+            {"name": "Video Editing", "proficiency": 70}
+        ],
+        "leadership": [
+            {"name": "Team Management", "proficiency": 95},
+            {"name": "Strategic Planning", "proficiency": 92},
+            {"name": "Budget Management", "proficiency": 88},
+            {"name": "Cross-functional Collaboration", "proficiency": 90},
+            {"name": "Public Speaking", "proficiency": 85}
+        ]
+    },
+    "languages": [
+        {
+            "name": "English",
+            "proficiency": 100,
+            "level": "Native"
+        },
+        {
+            "name": "Spanish",
+            "proficiency": 95,
+            "level": "Native"
+        },
+        {
+            "name": "French",
+            "proficiency": 75,
+            "level": "Professional"
+        },
+        {
+            "name": "Portuguese",
+            "proficiency": 60,
+            "level": "Conversational"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "name": "Global Brand Relaunch Campaign",
+            "description": "Led comprehensive brand transformation and global market entry strategy for B2B SaaS platform",
+            "technologies": ["HubSpot", "Salesforce", "Google Analytics", "Adobe Creative Suite"],
+            "results": ["300% brand awareness increase", "$25M pipeline generated", "40% market share growth"],
+            "status": "completed"
+        },
+        {
+            "id": 2,
+            "name": "AI-Powered Marketing Attribution Platform",
+            "description": "Developed proprietary marketing attribution system using machine learning for multi-touch attribution",
+            "technologies": ["Python", "Tableau", "Google Analytics", "Custom APIs"],
+            "results": ["95% attribution accuracy", "30% budget optimization", "Real-time ROI tracking"],
+            "status": "ongoing"
+        },
+        {
+            "id": 3,
+            "name": "Influencer Marketing Automation",
+            "description": "Built scalable influencer marketing program with automated outreach and performance tracking",
+            "technologies": ["Grin", "AspireIQ", "Custom CRM", "Analytics Dashboard"],
+            "results": ["500% ROI", "10M+ impressions", "50+ brand partnerships"],
+            "status": "completed"
+        }
+    ],
+    "certifications": [
+        {
+            "id": 1,
+            "name": "Google Analytics Certified Professional",
+            "issuer": "Google",
+            "date": "2023",
+            "expiry": "2025",
+            "credential_id": "GA-CERT-2023-789"
+        },
+        {
+            "id": 2,
+            "name": "HubSpot Marketing Software Certified",
+            "issuer": "HubSpot Academy",
+            "date": "2023",
+            "expiry": "2025",
+            "credential_id": "HS-CERT-456789"
+        },
+        {
+            "id": 3,
+            "name": "Facebook Blueprint Certified",
+            "issuer": "Meta",
+            "date": "2022",
+            "expiry": "2024",
+            "credential_id": "FB-BP-2022-123"
+        },
+        {
+            "id": 4,
+            "name": "Salesforce Marketing Cloud Consultant",
+            "issuer": "Salesforce",
+            "date": "2022",
+            "expiry": "2025",
+            "credential_id": "SF-MC-2022-456"
+        }
+    ],
+    "achievements": [
+        {
+            "title": "Marketing Executive of the Year",
+            "organization": "Marketing Leadership Awards",
+            "year": "2023",
+            "description": "Recognized for outstanding leadership in driving growth and innovation"
+        },
+        {
+            "title": "Top 40 Under 40 Marketing Leaders",
+            "organization": "Marketing Magazine",
+            "year": "2022",
+            "description": "Featured among industry's most influential young marketing executives"
+        },
+        {
+            "title": "Best Integrated Campaign",
+            "organization": "Digital Marketing Awards",
+            "year": "2021",
+            "description": "Won for multi-channel customer acquisition campaign"
+        }
+    ],
+    "volunteer_work": [
+        {
+            "organization": "Women in Marketing",
+            "role": "Board Member & Mentor",
+            "start_date": "2020",
+            "end_date": "Present",
+            "description": "Mentoring emerging female marketing professionals and advocating for diversity in leadership"
+        },
+        {
+            "organization": "Marketing Education Foundation",
+            "role": "Scholarship Committee Chair",
+            "start_date": "2019",
+            "end_date": "Present",
+            "description": "Providing educational opportunities for underrepresented students in marketing"
+        }
+    ],
+    "speaking_engagements": [
+        {
+            "event": "MarketingProfs B2B Forum",
+            "topic": "AI-Driven Marketing Attribution",
+            "year": "2023",
+            "audience_size": "2000+"
+        },
+        {
+            "event": "Content Marketing World",
+            "topic": "Building Global Brand Strategies",
+            "year": "2022",
+            "audience_size": "5000+"
+        }
+    ],
+    "publications": [
+        {
+            "title": "The Future of Marketing Attribution",
+            "publication": "Harvard Business Review",
+            "date": "2023",
+            "url": "https://hbr.org/marketing-attribution-future"
+        },
+        {
+            "title": "Scaling Marketing Teams in High-Growth Startups",
+            "publication": "Marketing Land",
+            "date": "2022",
+            "url": "https://marketingland.com/scaling-marketing-teams"
+        }
+    ],
+    "metadata": {
+        "last_updated": "2024-12-08",
+        "version": "2.0",
+        "template": "executive-marketing-professional",
+        "total_experience_years": 12,
+        "current_salary_range": "$200k-280k",
+        "availability": "Open to executive opportunities"
+    }
+}

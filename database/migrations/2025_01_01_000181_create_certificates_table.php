@@ -1,0 +1,40 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    /**
+     * Run the migrations.
+     */
+    public function up(): void
+    {
+        Schema::create('certificates', function (Blueprint $table) {
+            $table->bigIncrements('id');
+            $table->foreignId('user_id')->constrained()->onDelete('cascade');
+            $table->string('name');
+            $table->string('issuing_organization');
+            $table->date('issue_date');
+            $table->date('expiration_date')->nullable();
+            $table->string('credential_id')->nullable();
+            $table->text('description')->nullable();
+            $table->string('credential_url')->nullable();
+            $table->integer('order')->default(100);
+            // issued_at
+            $table->timestamp('issued_at')->nullable();
+            // expires_at
+            $table->timestamp('expires_at')->nullable();
+            $table->timestamps();
+        });
+    }
+
+    /**
+     * Reverse the migrations.
+     */
+    public function down(): void
+    {
+        Schema::dropIfExists('certificates');
+    }
+};

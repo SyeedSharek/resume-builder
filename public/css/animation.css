@@ -1,0 +1,63 @@
+/* -----------------------------------
+   Keyframe Animations
+----------------------------------- */
+
+/* Fade In Up */
+@keyframes myFadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* Fade In Left */
+@keyframes myFadeInLeft {
+  0% { opacity: 0; transform: translateX(-30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Fade In Right */
+@keyframes myFadeInRight {
+  0% { opacity: 0; transform: translateX(30px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Zoom In */
+@keyframes zoomInCustom {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+/* -----------------------------------
+   Base Styles for Scroll Animations
+----------------------------------- */
+.scroll-animate {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* Visible state (triggered by JS) */
+.scroll-animate.visible {
+  visibility: visible;
+  opacity: 1;
+}
+
+/* -----------------------------------
+   Animation Variants (controlled by data-anim)
+----------------------------------- */
+.fade-in-up.visible { animation: myFadeInUp 0.8s ease forwards; }
+.fade-in-left.visible { animation: myFadeInLeft 0.8s ease forwards; }
+.fade-in-right.visible { animation: myFadeInRight 0.8s ease forwards; }
+.zoom-in.visible { animation: zoomInCustom 0.8s ease forwards; }
+
+/* -----------------------------------
+   Optional Delay Classes
+----------------------------------- */
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+.delay-4 { animation-delay: 0.8s; }
+.delay-5 { animation-delay: 1.0s; }
+.delay-6 { animation-delay: 1.2s; }
+.delay-7 { animation-delay: 1.4s; }
+.delay-8 { animation-delay: 1.6s; }
+
+

@@ -1,0 +1,83 @@
+<?php
+
+return [
+    'default' => 'default',
+    'documentations' => [
+        'default' => [
+            'api' => [
+                'title' => 'TalentHub API Documentation',
+                'version' => '1.0.0',
+                'description' => 'AI-Powered Resume Builder with Integrated Job Marketplace and Learning Management System',
+            ],
+            'routes' => [
+                'api' => 'api/documentation',
+            ],
+            'paths' => [
+                'use_absolute_path' => env('L5_SWAGGER_USE_ABSOLUTE_PATH', true),
+                'docs_json' => 'api-docs.json',
+                'docs_yaml' => 'api-docs.yaml',
+                'format_to_use_for_docs' => env('L5_FORMAT_TO_USE_FOR_DOCS', 'json'),
+                'docs' => storage_path('api-docs'),
+                'views' => resource_path('views/vendor/l5-swagger'),
+                'base' => env('L5_SWAGGER_BASE_PATH', null),
+                'swagger_ui_assets_path' => 'https://unpkg.com/swagger-ui-dist@5.18.3/',
+                'excludes' => [],
+                'annotations' => [
+                    app_path(),
+                    base_path('routes'),
+                ],
+            ],
+            'scanOptions' => [
+                'default_processors_configuration' => [],
+                'analyser' => null,
+                'analysis' => null,
+                'custom_query_path_parameters' => [],
+                'processors' => [],
+                'pattern' => null,
+                'exclude' => [],
+                'open_api_spec_version' => env('L5_SWAGGER_OPEN_API_SPEC_VERSION', \L5Swagger\Generator::OPEN_API_DEFAULT_SPEC_VERSION),
+            ],
+        ],
+    ],
+    'defaults' => [
+        'routes' => [
+            'docs' => 'docs',
+            'oauth2_callback' => 'api/oauth2-callback',
+            'middleware' => [
+                'docs' => [],
+                'asset' => [],
+                'oauth2_callback' => [],
+            ],
+            'group_options' => [],
+        ],
+        'paths' => [
+            'docs' => storage_path('api-docs'),
+            'views' => base_path('resources/views/vendor/l5-swagger'),
+            'base' => env('L5_SWAGGER_BASE_PATH', null),
+            'swagger_ui_assets_path' => env('L5_SWAGGER_UI_ASSETS_PATH', null),
+            'excludes' => [],
+        ],
+        'scanOptions' => [
+            'analyser' => null,
+            'analysis' => null,
+            'processors' => [],
+            'pattern' => null,
+            'exclude' => [],
+        ],
+        'securityDefinitions' => [
+            'securitySchemes' => [],
+            'security' => [],
+        ],
+        'generate_always' => env('L5_SWAGGER_GENERATE_ALWAYS', false),
+        'generate_yaml_copy' => env('L5_SWAGGER_GENERATE_YAML_COPY', false),
+        'proxy' => false,
+        'additional_config_url' => null,
+        'operations_sort' => env('L5_SWAGGER_OPERATIONS_SORT', null),
+        'validator_url' => null,
+        'ui_extra_css' => 'https://unpkg.com/swagger-ui-dist@5.18.3/swagger-ui.css',
+        'ui_extra_js' => 'https://unpkg.com/swagger-ui-dist@5.18.3/swagger-ui-bundle.js',
+    ],
+    'constants' => [
+        'L5_SWAGGER_CONST_HOST' => env('L5_SWAGGER_CONST_HOST', 'http://127.0.0.1:8000'),
+    ],
+];

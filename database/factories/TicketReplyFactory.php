@@ -1,0 +1,32 @@
+<?php
+
+namespace Database\Factories;
+
+use App\Models\TicketReply;
+use App\Models\SupportTicket;
+use App\Models\User;
+use Illuminate\Database\Eloquent\Factories\Factory;
+
+class TicketReplyFactory extends Factory
+{
+    /**
+     * The name of the factory's corresponding model.
+     *
+     * @var string
+     */
+    protected $model = TicketReply::class;
+
+    /**
+     * Define the model's default state.
+     *
+     * @return array
+     */
+    public function definition()
+    {
+        return [
+            'support_ticket_id' => SupportTicket::factory(),
+            'user_id' => User::factory(),
+            'message' => $this->faker->paragraph,
+        ];
+    }
+}

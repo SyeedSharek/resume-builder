@@ -1,0 +1,138 @@
+/* ===================================== */
+/* REGISTER PAGE STYLES */
+/* ===================================== */
+
+/* Hero Section */
+.register-hero-section {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+}
+
+.register-icon-wrapper {
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.register-benefits {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Account Type Cards */
+.register-card {
+    transition: all 0.3s ease;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.register-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+.register-card-icon .icon-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.register-card:hover .icon-circle {
+    transform: scale(1.1);
+}
+
+.register-card-icon i {
+    font-size: 2.5rem;
+}
+
+/* Features List */
+.register-features {
+    font-size: 0.9rem;
+}
+
+.register-features li {
+    padding: 0.25rem 0;
+}
+
+/* Buttons */
+.register-btn {
+    border-radius: 12px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    text-transform: none;
+}
+
+.register-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Login Prompt */
+.register-login-prompt {
+    border-radius: 16px;
+    border: 1px solid #e9ecef;
+}
+
+/* Trust Section */
+.register-trust-section {
+    background: #fff;
+}
+
+.trust-stat {
+    padding: 1rem;
+}
+
+.trust-stat h3 {
+    font-size: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .register-hero-section {
+        padding: 3rem 0;
+    }
+    
+    .register-card {
+        margin-bottom: 1.5rem;
+    }
+    
+    .register-card-icon .icon-circle {
+        width: 60px;
+        height: 60px;
+    }
+    
+    .register-card-icon i {
+        font-size: 2rem;
+    }
+    
+    .trust-stat h3 {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .register-benefits {
+        flex-direction: column;
+        gap: 1rem !important;
+    }
+    
+    .register-card-body {
+        padding: 2rem 1.5rem;
+    }
+    
+    .register-btn {
+        padding: 0.75rem 1.5rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

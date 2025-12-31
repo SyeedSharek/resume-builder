@@ -1,0 +1,47 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <rect width="1200" height="600" fill="url(#bgGradient)"/>
+  
+  <!-- Floating geometric shapes -->
+  <circle cx="100" cy="100" r="30" fill="url(#shape1)" opacity="0.1"/>
+  <rect x="1000" y="50" width="60" height="60" rx="12" fill="url(#shape2)" opacity="0.1"/>
+  <polygon points="200,500 250,450 300,500 250,550" fill="url(#shape3)" opacity="0.1"/>
+  <circle cx="1100" cy="400" r="40" fill="url(#shape4)" opacity="0.1"/>
+  <rect x="50" y="400" width="80" height="80" rx="16" fill="url(#shape5)" opacity="0.1"/>
+  
+  <!-- Connection lines -->
+  <path d="M100 100 Q300 200 500 150" stroke="url(#lineGradient)" stroke-width="2" opacity="0.2" fill="none"/>
+  <path d="M700 100 Q900 250 1100 200" stroke="url(#lineGradient)" stroke-width="2" opacity="0.2" fill="none"/>
+  <path d="M200 500 Q600 400 1000 450" stroke="url(#lineGradient)" stroke-width="2" opacity="0.2" fill="none"/>
+  
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:0.05"/>
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:0.05"/>
+    </linearGradient>
+    <linearGradient id="shape1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+    <linearGradient id="shape2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+    <linearGradient id="shape3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="shape4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+    <linearGradient id="shape5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+  </defs>
+</svg>

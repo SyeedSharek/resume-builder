@@ -1,0 +1,287 @@
+{
+    "personal_info": {
+        "name": "Alexandra Chen",
+        "title": "Senior Full-Stack Engineer & Tech Lead",
+        "summary": "Innovative software engineer with 8+ years of experience architecting scalable systems, leading cross-functional teams, and driving digital transformation initiatives. Expertise in cloud-native solutions, microservices architecture, and modern web technologies with a proven track record of delivering high-impact products.",
+        "profile_image": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+        "contact": {
+            "email": "alexandra.chen@techmail.com",
+            "phone": "+1 (555) 987-6543",
+            "location": "San Francisco, CA",
+            "linkedin": "linkedin.com/in/alexandra-chen-dev",
+            "github": "github.com/alexchen-dev",
+            "website": "www.alexandrachen.dev",
+            "portfolio": "portfolio.alexandrachen.dev"
+        }
+    },
+    "experience": [
+        {
+            "id": 1,
+            "job_title": "Senior Full-Stack Engineer & Tech Lead",
+            "company": "CloudTech Innovations",
+            "location": "San Francisco, CA",
+            "start_date": "2022",
+            "end_date": "Present",
+            "current": true,
+            "achievements": [
+                "Architected and led development of cloud-native microservices platform serving 2M+ users",
+                "Reduced system latency by 65% through implementation of advanced caching strategies and database optimization",
+                "Led cross-functional team of 12 engineers across 3 product verticals",
+                "Established DevOps practices reducing deployment time from 4 hours to 15 minutes",
+                "Mentored 8 junior developers and implemented comprehensive code review processes",
+                "Drove adoption of TypeScript and modern React patterns across engineering organization"
+            ]
+        },
+        {
+            "id": 2,
+            "job_title": "Senior Software Engineer",
+            "company": "FinTech Solutions Corp",
+            "location": "Remote",
+            "start_date": "2020",
+            "end_date": "2022",
+            "current": false,
+            "achievements": [
+                "Built secure payment processing system handling $50M+ in transactions monthly",
+                "Developed real-time fraud detection algorithms reducing false positives by 40%",
+                "Implemented comprehensive testing strategy achieving 95% code coverage",
+                "Collaborated with compliance team to ensure SOC 2 and PCI DSS certification",
+                "Optimized database performance resulting in 3x faster query execution times"
+            ]
+        },
+        {
+            "id": 3,
+            "job_title": "Full Stack Developer",
+            "company": "Digital Marketing Hub",
+            "location": "New York, NY",
+            "start_date": "2018",
+            "end_date": "2020",
+            "current": false,
+            "achievements": [
+                "Developed analytics dashboard processing 100M+ data points daily",
+                "Built responsive web applications using React, Node.js, and PostgreSQL",
+                "Implemented automated testing pipeline reducing bug reports by 70%",
+                "Collaborated with design team to create pixel-perfect user interfaces",
+                "Integrated third-party APIs including Google Analytics, Facebook Ads, and Salesforce"
+            ]
+        },
+        {
+            "id": 4,
+            "job_title": "Software Developer",
+            "company": "StartupTech Ventures",
+            "location": "Austin, TX",
+            "start_date": "2016",
+            "end_date": "2018",
+            "current": false,
+            "achievements": [
+                "Built MVP for mobile-first social platform using React Native and Firebase",
+                "Developed RESTful APIs serving iOS and Android applications",
+                "Implemented real-time messaging system using WebSocket technology",
+                "Participated in Agile development processes and sprint planning",
+                "Contributed to open-source projects and technical blog posts"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "degree": "Master of Science in Computer Science",
+            "institution": "Stanford University",
+            "start_date": "2014",
+            "end_date": "2016",
+            "gpa": "3.9",
+            "honors": "Summa Cum Laude",
+            "specialization": "Artificial Intelligence & Machine Learning",
+            "thesis": "Distributed Systems Optimization for Real-time Data Processing"
+        },
+        {
+            "id": 2,
+            "degree": "Bachelor of Science in Software Engineering",
+            "institution": "UC Berkeley",
+            "start_date": "2010",
+            "end_date": "2014",
+            "gpa": "3.85",
+            "honors": "Magna Cum Laude",
+            "activities": ["ACM Programming Team Captain", "CS Tutoring Program", "Hackathon Organizer"]
+        }
+    ],
+    "skills": {
+        "frontend": [
+            {"name": "React", "proficiency": 95},
+            {"name": "TypeScript", "proficiency": 90},
+            {"name": "Next.js", "proficiency": 88},
+            {"name": "Vue.js", "proficiency": 85},
+            {"name": "JavaScript (ES6+)", "proficiency": 95},
+            {"name": "HTML5/CSS3", "proficiency": 92},
+            {"name": "Tailwind CSS", "proficiency": 85},
+            {"name": "Redux/Zustand", "proficiency": 88}
+        ],
+        "backend": [
+            {"name": "Node.js", "proficiency": 92},
+            {"name": "Python", "proficiency": 88},
+            {"name": "Go", "proficiency": 80},
+            {"name": "Laravel", "proficiency": 85},
+            {"name": "Express.js", "proficiency": 90},
+            {"name": "FastAPI", "proficiency": 82},
+            {"name": "GraphQL", "proficiency": 85},
+            {"name": "REST APIs", "proficiency": 95}
+        ],
+        "database": [
+            {"name": "PostgreSQL", "proficiency": 90},
+            {"name": "MongoDB", "proficiency": 85},
+            {"name": "Redis", "proficiency": 80},
+            {"name": "MySQL", "proficiency": 88},
+            {"name": "Elasticsearch", "proficiency": 75}
+        ],
+        "cloud_devops": [
+            {"name": "AWS", "proficiency": 88},
+            {"name": "Docker", "proficiency": 90},
+            {"name": "Kubernetes", "proficiency": 82},
+            {"name": "Terraform", "proficiency": 78},
+            {"name": "CI/CD", "proficiency": 85},
+            {"name": "GitHub Actions", "proficiency": 88},
+            {"name": "Monitoring (DataDog)", "proficiency": 80}
+        ],
+        "tools": [
+            {"name": "Git", "proficiency": 95},
+            {"name": "VS Code", "proficiency": 92},
+            {"name": "Postman", "proficiency": 88},
+            {"name": "Figma", "proficiency": 75},
+            {"name": "Jira", "proficiency": 85},
+            {"name": "Slack", "proficiency": 90}
+        ]
+    },
+    "languages": [
+        {
+            "name": "English",
+            "proficiency": 100,
+            "level": "Native"
+        },
+        {
+            "name": "Mandarin Chinese",
+            "proficiency": 95,
+            "level": "Native"
+        },
+        {
+            "name": "Spanish",
+            "proficiency": 80,
+            "level": "Professional"
+        },
+        {
+            "name": "Japanese",
+            "proficiency": 65,
+            "level": "Conversational"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "name": "CloudSync Analytics Platform",
+            "description": "Enterprise-grade analytics platform processing 10M+ events daily with real-time dashboards and ML-powered insights",
+            "technologies": ["React", "TypeScript", "Node.js", "PostgreSQL", "Redis", "AWS", "Docker"],
+            "url": "https://github.com/alexchen-dev/cloudsync-analytics",
+            "demo": "https://cloudsync-demo.alexandrachen.dev",
+            "status": "completed",
+            "highlights": ["99.9% uptime", "Sub-second query response", "Auto-scaling architecture"]
+        },
+        {
+            "id": 2,
+            "name": "SecureChat Pro",
+            "description": "End-to-end encrypted messaging platform with advanced security features and team collaboration tools",
+            "technologies": ["Next.js", "Go", "WebRTC", "PostgreSQL", "WebSocket", "Kubernetes"],
+            "url": "https://github.com/alexchen-dev/securechat-pro",
+            "demo": "https://securechat.alexandrachen.dev",
+            "status": "ongoing",
+            "highlights": ["E2E encryption", "Real-time messaging", "Video calls"]
+        },
+        {
+            "id": 3,
+            "name": "AI Code Review Assistant",
+            "description": "Machine learning-powered code review tool that provides intelligent suggestions and detects potential issues",
+            "technologies": ["Python", "FastAPI", "TensorFlow", "React", "MongoDB", "Docker"],
+            "url": "https://github.com/alexchen-dev/ai-code-reviewer",
+            "status": "completed",
+            "highlights": ["85% accuracy", "Multi-language support", "GitHub integration"]
+        }
+    ],
+    "certifications": [
+        {
+            "id": 1,
+            "name": "AWS Certified Solutions Architect - Professional",
+            "issuer": "Amazon Web Services",
+            "date": "2023",
+            "expiry": "2026",
+            "credential_id": "AWS-SAP-987654",
+            "verification_url": "https://aws.amazon.com/verification"
+        },
+        {
+            "id": 2,
+            "name": "Certified Kubernetes Administrator (CKA)",
+            "issuer": "Cloud Native Computing Foundation",
+            "date": "2023",
+            "expiry": "2026",
+            "credential_id": "CKA-2023-456789"
+        },
+        {
+            "id": 3,
+            "name": "Google Cloud Professional Developer",
+            "issuer": "Google Cloud",
+            "date": "2022",
+            "expiry": "2025",
+            "credential_id": "GCP-PD-789012"
+        },
+        {
+            "id": 4,
+            "name": "MongoDB Certified Developer",
+            "issuer": "MongoDB Inc.",
+            "date": "2022",
+            "expiry": "2025",
+            "credential_id": "MDB-DEV-2022-123"
+        }
+    ],
+    "preferences": {
+        "theme": "modern",
+        "primary_color": "#007bff",
+        "show_profile_image": true,
+        "show_projects": true,
+        "show_certifications": true,
+        "sections_order": [
+            "experience",
+            "education",
+            "skills",
+            "projects",
+            "certifications",
+            "languages"
+        ]
+    },
+    "achievements": [
+        {
+            "title": "Technical Leadership Award",
+            "organization": "CloudTech Innovations",
+            "year": "2023",
+            "description": "Recognized for outstanding technical leadership and mentorship"
+        },
+        {
+            "title": "Open Source Contributor",
+            "organization": "React Community",
+            "year": "2022-Present",
+            "description": "Active contributor to React ecosystem with 500+ GitHub stars"
+        }
+    ],
+    "volunteer_work": [
+        {
+            "organization": "Code for Good",
+            "role": "Technical Mentor",
+            "start_date": "2021",
+            "end_date": "Present",
+            "description": "Mentoring underrepresented students in software development"
+        }
+    ],
+    "metadata": {
+        "last_updated": "2024-12-08",
+        "version": "2.0",
+        "template": "modern-professional-enhanced",
+        "total_experience_years": 8,
+        "current_salary_range": "$180k-220k",
+        "availability": "Open to new opportunities"
+    }
+}

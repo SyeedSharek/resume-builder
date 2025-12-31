@@ -1,0 +1,12 @@
+<svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="60" height="60" rx="12" fill="url(#courseGradient)"/>
+  <path d="M20 25L30 20L40 25V35L30 40L20 35V25Z" fill="white" opacity="0.9"/>
+  <circle cx="30" cy="30" r="3" fill="white"/>
+  <path d="M25 30L35 30M30 25L30 35" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="courseGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+</svg>

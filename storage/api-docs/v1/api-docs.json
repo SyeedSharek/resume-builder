@@ -1,0 +1,1690 @@
+{
+    "openapi": "3.0.0",
+    "info": {
+        "title": "TalentHub API",
+        "description": "AI-Powered Resume Builder with Integrated Job Marketplace and Learning Management System",
+        "contact": {
+            "email": "api@talenthub.com"
+        },
+        "version": "1.0.0"
+    },
+    "servers": [
+        {
+            "url": "http://127.0.0.1:8000",
+            "description": "TalentHub API Server"
+        }
+    ],
+    "paths": {
+        "/api/v1/admin/login": {
+            "post": {
+                "tags": [
+                    "Admin Authentication"
+                ],
+                "summary": "Admin login",
+                "description": "Authenticate admin user and return access token",
+                "operationId": "e891f3fa494b524b90ab9407731a0160",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "email",
+                                    "password"
+                                ],
+                                "properties": {
+                                    "email": {
+                                        "type": "string",
+                                        "format": "email",
+                                        "example": "admin@talenthub.com"
+                                    },
+                                    "password": {
+                                        "type": "string",
+                                        "format": "password",
+                                        "example": "password"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Login successful",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Login successful"
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "user": {
+                                                    "$ref": "#/components/schemas/User"
+                                                },
+                                                "token": {
+                                                    "type": "string",
+                                                    "example": "1|abc123..."
+                                                },
+                                                "token_type": {
+                                                    "type": "string",
+                                                    "example": "Bearer"
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "Invalid credentials"
+                    },
+                    "403": {
+                        "description": "Unauthorized role access"
+                    }
+                }
+            }
+        },
+        "/api/v1/admin/logout": {
+            "post": {
+                "tags": [
+                    "Admin Authentication"
+                ],
+                "summary": "Admin logout",
+                "description": "Logout admin user and revoke access token",
+                "operationId": "e9035b3b1bd3efb692af2c3d2cdab2cc",
+                "responses": {
+                    "200": {
+                        "description": "Logged out successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Logged out successfully"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/admin/profile": {
+            "get": {
+                "tags": [
+                    "Admin Authentication"
+                ],
+                "summary": "Get admin profile",
+                "description": "Get authenticated admin user profile",
+                "operationId": "ee11719f21946ec440f6d89ae818ad0a",
+                "responses": {
+                    "200": {
+                        "description": "Profile retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Profile retrieved successfully"
+                                        },
+                                        "data": {
+                                            "$ref": "#/components/schemas/User"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/admin/dashboard": {
+            "get": {
+                "tags": [
+                    "Admin Management"
+                ],
+                "summary": "Get admin dashboard data",
+                "description": "Retrieve admin dashboard overview with key metrics",
+                "operationId": "a8ae4e9b6794d09a350248b2f18f59bd",
+                "responses": {
+                    "200": {
+                        "description": "Dashboard data retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Dashboard data retrieved successfully"
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "total_users": {
+                                                    "type": "integer",
+                                                    "example": 1250
+                                                },
+                                                "total_revenue": {
+                                                    "type": "number",
+                                                    "example": 45000
+                                                },
+                                                "active_subscriptions": {
+                                                    "type": "integer",
+                                                    "example": 890
+                                                },
+                                                "pending_payouts": {
+                                                    "type": "integer",
+                                                    "example": 15
+                                                },
+                                                "recent_activities": {
+                                                    "type": "array",
+                                                    "items": {
+                                                        "type": "object"
+                                                    }
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/admin/users": {
+            "get": {
+                "tags": [
+                    "Admin Management"
+                ],
+                "summary": "List all users",
+                "description": "Get paginated list of all users with search and filtering",
+                "operationId": "beb90f6765b79cf7c97d1be50deca273",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "description": "Page number",
+                        "schema": {
+                            "type": "integer",
+                            "example": 1
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "Items per page",
+                        "schema": {
+                            "type": "integer",
+                            "example": 15
+                        }
+                    },
+                    {
+                        "name": "search",
+                        "in": "query",
+                        "description": "Search in name and email",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "role",
+                        "in": "query",
+                        "description": "Filter by role",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "admin",
+                                "customer",
+                                "instructor",
+                                "vendor"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "status",
+                        "in": "query",
+                        "description": "Filter by status",
+                        "schema": {
+                            "type": "boolean"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Users retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Success"
+                                        },
+                                        "data": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/components/schemas/User"
+                                            }
+                                        },
+                                        "meta": {
+                                            "properties": {
+                                                "pagination": {
+                                                    "properties": {
+                                                        "current_page": {
+                                                            "type": "integer",
+                                                            "example": 1
+                                                        },
+                                                        "total": {
+                                                            "type": "integer",
+                                                            "example": 100
+                                                        }
+                                                    },
+                                                    "type": "object"
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/login": {
+            "post": {
+                "tags": [
+                    "Customer Authentication"
+                ],
+                "summary": "Customer login",
+                "description": "Authenticate customer user and return access token",
+                "operationId": "639f6f5f5ed42bc75ef3bf24895aa6d9",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "email",
+                                    "password"
+                                ],
+                                "properties": {
+                                    "email": {
+                                        "type": "string",
+                                        "format": "email",
+                                        "example": "customer@example.com"
+                                    },
+                                    "password": {
+                                        "type": "string",
+                                        "format": "password",
+                                        "example": "password"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Login successful",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Login successful"
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "user": {
+                                                    "$ref": "#/components/schemas/User"
+                                                },
+                                                "token": {
+                                                    "type": "string",
+                                                    "example": "2|def456..."
+                                                },
+                                                "token_type": {
+                                                    "type": "string",
+                                                    "example": "Bearer"
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    },
+                    "401": {
+                        "description": "Invalid credentials"
+                    },
+                    "403": {
+                        "description": "Unauthorized role access"
+                    }
+                }
+            }
+        },
+        "/api/v1/customer/logout": {
+            "post": {
+                "tags": [
+                    "Customer Authentication"
+                ],
+                "summary": "Customer logout",
+                "operationId": "186018806bfc554d0f465174169ebbf5",
+                "responses": {
+                    "200": {
+                        "description": "Logged out successfully"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/profile": {
+            "get": {
+                "tags": [
+                    "Customer Authentication"
+                ],
+                "summary": "Get customer profile",
+                "operationId": "a769dc782ef3207bab3c9011f2476624",
+                "responses": {
+                    "200": {
+                        "description": "Profile retrieved successfully"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/dashboard": {
+            "get": {
+                "tags": [
+                    "Customer Services"
+                ],
+                "summary": "Get customer dashboard",
+                "description": "Retrieve customer dashboard overview with profile completion and activity summary",
+                "operationId": "535721e18ff58cb0d6afd767e8b72861",
+                "responses": {
+                    "200": {
+                        "description": "Dashboard data retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "profile_completion": {
+                                                    "type": "integer",
+                                                    "example": 85
+                                                },
+                                                "resumes_count": {
+                                                    "type": "integer",
+                                                    "example": 3
+                                                },
+                                                "applications_count": {
+                                                    "type": "integer",
+                                                    "example": 12
+                                                },
+                                                "courses_enrolled": {
+                                                    "type": "integer",
+                                                    "example": 5
+                                                },
+                                                "certificates_earned": {
+                                                    "type": "integer",
+                                                    "example": 2
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/dashboard/stats": {
+            "get": {
+                "tags": [
+                    "Customer Services"
+                ],
+                "summary": "Get customer statistics",
+                "operationId": "761a24ac26acf076596f1502fd6ae034",
+                "responses": {
+                    "200": {
+                        "description": "Statistics retrieved successfully"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/jobs": {
+            "get": {
+                "tags": [
+                    "Customer Services"
+                ],
+                "summary": "Browse available jobs",
+                "description": "Get paginated list of published jobs with search and filtering options",
+                "operationId": "b981c85b42ad378879bde47c1358bc47",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "description": "Page number",
+                        "schema": {
+                            "type": "integer",
+                            "example": 1
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "Items per page",
+                        "schema": {
+                            "type": "integer",
+                            "example": 15
+                        }
+                    },
+                    {
+                        "name": "search",
+                        "in": "query",
+                        "description": "Search in title, description, requirements",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "location",
+                        "in": "query",
+                        "description": "Filter by location",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "job_type",
+                        "in": "query",
+                        "description": "Filter by job type",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "full-time",
+                                "part-time",
+                                "contract",
+                                "freelance",
+                                "internship"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "experience_level",
+                        "in": "query",
+                        "description": "Filter by experience level",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "entry",
+                                "mid",
+                                "senior",
+                                "executive"
+                            ]
+                        }
+                    },
+                    {
+                        "name": "remote",
+                        "in": "query",
+                        "description": "Filter remote jobs",
+                        "schema": {
+                            "type": "boolean"
+                        }
+                    },
+                    {
+                        "name": "salary_min",
+                        "in": "query",
+                        "description": "Minimum salary",
+                        "schema": {
+                            "type": "number"
+                        }
+                    },
+                    {
+                        "name": "salary_max",
+                        "in": "query",
+                        "description": "Maximum salary",
+                        "schema": {
+                            "type": "number"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Jobs retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/components/schemas/Job"
+                                            }
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/customer/resumes": {
+            "get": {
+                "tags": [
+                    "Customer Services"
+                ],
+                "summary": "List user resumes",
+                "description": "Get paginated list of user's resumes with search and filtering",
+                "operationId": "9e46e4489e56bd7ec2c05ae064ff251e",
+                "parameters": [
+                    {
+                        "name": "page",
+                        "in": "query",
+                        "description": "Page number",
+                        "schema": {
+                            "type": "integer",
+                            "example": 1
+                        }
+                    },
+                    {
+                        "name": "per_page",
+                        "in": "query",
+                        "description": "Items per page",
+                        "schema": {
+                            "type": "integer",
+                            "example": 15
+                        }
+                    },
+                    {
+                        "name": "search",
+                        "in": "query",
+                        "description": "Search term",
+                        "schema": {
+                            "type": "string"
+                        }
+                    },
+                    {
+                        "name": "template_id",
+                        "in": "query",
+                        "description": "Filter by template",
+                        "schema": {
+                            "type": "integer"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Resumes retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "message": {
+                                            "type": "string",
+                                            "example": "Success"
+                                        },
+                                        "data": {
+                                            "type": "array",
+                                            "items": {
+                                                "$ref": "#/components/schemas/Resume"
+                                            }
+                                        },
+                                        "meta": {
+                                            "properties": {
+                                                "pagination": {
+                                                    "properties": {
+                                                        "current_page": {
+                                                            "type": "integer",
+                                                            "example": 1
+                                                        },
+                                                        "total": {
+                                                            "type": "integer",
+                                                            "example": 10
+                                                        }
+                                                    },
+                                                    "type": "object"
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            },
+            "post": {
+                "tags": [
+                    "Customer Services"
+                ],
+                "summary": "Create new resume",
+                "description": "Create a new resume with personal information and sections",
+                "operationId": "2bf2111b64a05428e5e19132f855c62e",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "title",
+                                    "template_id",
+                                    "personal_info"
+                                ],
+                                "properties": {
+                                    "title": {
+                                        "type": "string",
+                                        "example": "Software Developer Resume"
+                                    },
+                                    "template_id": {
+                                        "type": "integer",
+                                        "example": 1
+                                    },
+                                    "personal_info": {
+                                        "properties": {
+                                            "name": {
+                                                "type": "string",
+                                                "example": "John Doe"
+                                            },
+                                            "email": {
+                                                "type": "string",
+                                                "example": "john@example.com"
+                                            },
+                                            "phone": {
+                                                "type": "string",
+                                                "example": "+1234567890"
+                                            }
+                                        },
+                                        "type": "object"
+                                    },
+                                    "summary": {
+                                        "type": "string",
+                                        "example": "Experienced software developer..."
+                                    },
+                                    "experiences": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object"
+                                        }
+                                    },
+                                    "education": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object"
+                                        }
+                                    },
+                                    "skills": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object"
+                                        }
+                                    },
+                                    "projects": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "object"
+                                        }
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Resume created successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Resume"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation error"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/instructor/login": {
+            "post": {
+                "tags": [
+                    "Instructor Authentication"
+                ],
+                "summary": "Instructor login",
+                "operationId": "fed9f9cd5fce2961209da75dcc9c83b6",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "email",
+                                    "password"
+                                ],
+                                "properties": {
+                                    "email": {
+                                        "type": "string",
+                                        "format": "email",
+                                        "example": "instructor@example.com"
+                                    },
+                                    "password": {
+                                        "type": "string",
+                                        "format": "password",
+                                        "example": "password"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Login successful"
+                    },
+                    "401": {
+                        "description": "Invalid credentials"
+                    },
+                    "403": {
+                        "description": "Unauthorized role access"
+                    }
+                }
+            }
+        },
+        "/api/v1/instructor/dashboard": {
+            "get": {
+                "tags": [
+                    "Instructor Services"
+                ],
+                "summary": "Get instructor dashboard",
+                "description": "Retrieve instructor dashboard with courses, students, and earnings overview",
+                "operationId": "1045ffb19fd3efc8b4c391fba65c0cd7",
+                "responses": {
+                    "200": {
+                        "description": "Dashboard data retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "total_courses": {
+                                                    "type": "integer",
+                                                    "example": 8
+                                                },
+                                                "total_students": {
+                                                    "type": "integer",
+                                                    "example": 245
+                                                },
+                                                "total_earnings": {
+                                                    "type": "number",
+                                                    "example": 12500
+                                                },
+                                                "pending_payouts": {
+                                                    "type": "number",
+                                                    "example": 850
+                                                },
+                                                "course_ratings": {
+                                                    "type": "number",
+                                                    "example": 4.7
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/instructor/dashboard/stats": {
+            "get": {
+                "tags": [
+                    "Instructor Services"
+                ],
+                "summary": "Get instructor statistics",
+                "operationId": "40606785dc011372d7244db7a1d19379",
+                "responses": {
+                    "200": {
+                        "description": "Statistics retrieved successfully"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/instructor/earnings": {
+            "get": {
+                "tags": [
+                    "Instructor Services"
+                ],
+                "summary": "Get instructor earnings overview",
+                "description": "Retrieve comprehensive earnings data including total, pending, and paid earnings",
+                "operationId": "ec1539c0b871639a25af09d1c3a75524",
+                "parameters": [
+                    {
+                        "name": "period",
+                        "in": "query",
+                        "description": "Time period for earnings data",
+                        "schema": {
+                            "type": "string",
+                            "enum": [
+                                "7d",
+                                "30d",
+                                "90d",
+                                "1y"
+                            ],
+                            "example": "30d"
+                        }
+                    }
+                ],
+                "responses": {
+                    "200": {
+                        "description": "Earnings data retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "total_earnings": {
+                                                    "type": "number",
+                                                    "example": 15000
+                                                },
+                                                "pending_earnings": {
+                                                    "type": "number",
+                                                    "example": 2500
+                                                },
+                                                "paid_earnings": {
+                                                    "type": "number",
+                                                    "example": 12500
+                                                },
+                                                "earnings_by_period": {
+                                                    "type": "array",
+                                                    "items": {
+                                                        "type": "object"
+                                                    }
+                                                },
+                                                "recent_transactions": {
+                                                    "type": "array",
+                                                    "items": {
+                                                        "type": "object"
+                                                    }
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/vendor/login": {
+            "post": {
+                "tags": [
+                    "Vendor Authentication"
+                ],
+                "summary": "Vendor login",
+                "operationId": "11b20f1fc7ac77d2e1c1ac5b7705f42c",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "email",
+                                    "password"
+                                ],
+                                "properties": {
+                                    "email": {
+                                        "type": "string",
+                                        "format": "email",
+                                        "example": "vendor@example.com"
+                                    },
+                                    "password": {
+                                        "type": "string",
+                                        "format": "password",
+                                        "example": "password"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "200": {
+                        "description": "Login successful"
+                    },
+                    "401": {
+                        "description": "Invalid credentials"
+                    },
+                    "403": {
+                        "description": "Unauthorized role access"
+                    }
+                }
+            }
+        },
+        "/api/v1/vendor/dashboard": {
+            "get": {
+                "tags": [
+                    "Vendor Services"
+                ],
+                "summary": "Get vendor dashboard",
+                "description": "Retrieve vendor dashboard with jobs, applications, and hiring metrics",
+                "operationId": "75532548e38c894900206a4b3728fdce",
+                "responses": {
+                    "200": {
+                        "description": "Dashboard data retrieved successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "properties": {
+                                        "success": {
+                                            "type": "boolean",
+                                            "example": true
+                                        },
+                                        "data": {
+                                            "properties": {
+                                                "active_jobs": {
+                                                    "type": "integer",
+                                                    "example": 15
+                                                },
+                                                "total_applications": {
+                                                    "type": "integer",
+                                                    "example": 234
+                                                },
+                                                "shortlisted_candidates": {
+                                                    "type": "integer",
+                                                    "example": 45
+                                                },
+                                                "interviews_scheduled": {
+                                                    "type": "integer",
+                                                    "example": 12
+                                                },
+                                                "hires_made": {
+                                                    "type": "integer",
+                                                    "example": 8
+                                                }
+                                            },
+                                            "type": "object"
+                                        }
+                                    },
+                                    "type": "object"
+                                }
+                            }
+                        }
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/vendor/dashboard/stats": {
+            "get": {
+                "tags": [
+                    "Vendor Services"
+                ],
+                "summary": "Get vendor statistics",
+                "operationId": "f6e621b834dd4fb927ab7bb4753f9bbb",
+                "responses": {
+                    "200": {
+                        "description": "Statistics retrieved successfully"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        },
+        "/api/v1/vendor/jobs": {
+            "post": {
+                "tags": [
+                    "Vendor Services"
+                ],
+                "summary": "Create new job posting",
+                "description": "Create a new job posting with requirements, benefits, and skills",
+                "operationId": "1adb2be7e601fd5631e5164324964165",
+                "requestBody": {
+                    "required": true,
+                    "content": {
+                        "application/json": {
+                            "schema": {
+                                "required": [
+                                    "title",
+                                    "description",
+                                    "requirements",
+                                    "job_type",
+                                    "experience_level",
+                                    "location",
+                                    "salary_currency",
+                                    "expires_at"
+                                ],
+                                "properties": {
+                                    "title": {
+                                        "type": "string",
+                                        "example": "Senior Software Developer"
+                                    },
+                                    "description": {
+                                        "type": "string",
+                                        "example": "We are looking for an experienced software developer..."
+                                    },
+                                    "requirements": {
+                                        "type": "string",
+                                        "example": "5+ years experience in PHP, Laravel..."
+                                    },
+                                    "job_type": {
+                                        "type": "string",
+                                        "enum": [
+                                            "full-time",
+                                            "part-time",
+                                            "contract",
+                                            "freelance",
+                                            "internship"
+                                        ],
+                                        "example": "full-time"
+                                    },
+                                    "experience_level": {
+                                        "type": "string",
+                                        "enum": [
+                                            "entry",
+                                            "mid",
+                                            "senior",
+                                            "executive"
+                                        ],
+                                        "example": "senior"
+                                    },
+                                    "location": {
+                                        "type": "string",
+                                        "example": "New York, NY"
+                                    },
+                                    "remote": {
+                                        "type": "boolean",
+                                        "example": true
+                                    },
+                                    "salary_min": {
+                                        "type": "number",
+                                        "example": 80000
+                                    },
+                                    "salary_max": {
+                                        "type": "number",
+                                        "example": 120000
+                                    },
+                                    "salary_currency": {
+                                        "type": "string",
+                                        "example": "USD"
+                                    },
+                                    "benefits": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "example": [
+                                            "Health Insurance",
+                                            "401k",
+                                            "Remote Work"
+                                        ]
+                                    },
+                                    "skills_required": {
+                                        "type": "array",
+                                        "items": {
+                                            "type": "string"
+                                        },
+                                        "example": [
+                                            "PHP",
+                                            "Laravel",
+                                            "MySQL",
+                                            "JavaScript"
+                                        ]
+                                    },
+                                    "expires_at": {
+                                        "type": "string",
+                                        "format": "date",
+                                        "example": "2024-03-01"
+                                    },
+                                    "application_deadline": {
+                                        "type": "string",
+                                        "format": "date",
+                                        "example": "2024-02-28"
+                                    }
+                                },
+                                "type": "object"
+                            }
+                        }
+                    }
+                },
+                "responses": {
+                    "201": {
+                        "description": "Job created successfully",
+                        "content": {
+                            "application/json": {
+                                "schema": {
+                                    "$ref": "#/components/schemas/Job"
+                                }
+                            }
+                        }
+                    },
+                    "422": {
+                        "description": "Validation error"
+                    }
+                },
+                "security": [
+                    {
+                        "bearerAuth": []
+                    }
+                ]
+            }
+        }
+    },
+    "components": {
+        "schemas": {
+            "Application": {
+                "title": "Application",
+                "description": "Job application model",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "status": {
+                        "type": "string",
+                        "enum": [
+                            "pending",
+                            "shortlisted",
+                            "interviewed",
+                            "hired",
+                            "rejected",
+                            "withdrawn"
+                        ],
+                        "example": "pending"
+                    },
+                    "cover_letter": {
+                        "type": "string",
+                        "example": "I am interested in this position..."
+                    },
+                    "expected_salary": {
+                        "type": "number",
+                        "example": 75000
+                    },
+                    "available_from": {
+                        "type": "string",
+                        "format": "date",
+                        "example": "2024-02-01"
+                    },
+                    "viewed_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "shortlisted_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "rejected_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "hired_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "rejection_reason": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "offer_details": {
+                        "type": "string",
+                        "nullable": true
+                    },
+                    "salary_offered": {
+                        "type": "number",
+                        "nullable": true
+                    },
+                    "start_date": {
+                        "type": "string",
+                        "format": "date",
+                        "nullable": true
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "type": "object"
+            },
+            "Course": {
+                "title": "Course",
+                "description": "Course model",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "title": {
+                        "type": "string",
+                        "example": "Advanced PHP Development"
+                    },
+                    "description": {
+                        "type": "string",
+                        "example": "Learn advanced PHP concepts and frameworks"
+                    },
+                    "short_description": {
+                        "type": "string",
+                        "example": "Master PHP development"
+                    },
+                    "level": {
+                        "type": "string",
+                        "enum": [
+                            "beginner",
+                            "intermediate",
+                            "advanced"
+                        ],
+                        "example": "intermediate"
+                    },
+                    "price": {
+                        "type": "number",
+                        "example": 99.99
+                    },
+                    "duration_hours": {
+                        "type": "integer",
+                        "example": 40
+                    },
+                    "status": {
+                        "type": "string",
+                        "enum": [
+                            "draft",
+                            "published",
+                            "archived"
+                        ],
+                        "example": "published"
+                    },
+                    "thumbnail": {
+                        "type": "string",
+                        "example": "https://example.com/course-thumbnail.jpg"
+                    },
+                    "rating": {
+                        "type": "number",
+                        "example": 4.5
+                    },
+                    "reviews_count": {
+                        "type": "integer",
+                        "example": 150
+                    },
+                    "enrollments_count": {
+                        "type": "integer",
+                        "example": 500
+                    },
+                    "published_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "type": "object"
+            },
+            "Job": {
+                "title": "Job",
+                "description": "Job model",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "title": {
+                        "type": "string",
+                        "example": "Senior Software Developer"
+                    },
+                    "description": {
+                        "type": "string",
+                        "example": "We are looking for a senior software developer..."
+                    },
+                    "requirements": {
+                        "type": "string",
+                        "example": "5+ years experience in PHP..."
+                    },
+                    "job_type": {
+                        "type": "string",
+                        "example": "full-time"
+                    },
+                    "experience_level": {
+                        "type": "string",
+                        "example": "senior"
+                    },
+                    "location": {
+                        "type": "string",
+                        "example": "New York, NY"
+                    },
+                    "remote": {
+                        "type": "boolean",
+                        "example": true
+                    },
+                    "salary_min": {
+                        "type": "number",
+                        "example": 80000
+                    },
+                    "salary_max": {
+                        "type": "number",
+                        "example": 120000
+                    },
+                    "salary_currency": {
+                        "type": "string",
+                        "example": "USD"
+                    },
+                    "status": {
+                        "type": "string",
+                        "example": "published"
+                    },
+                    "views_count": {
+                        "type": "integer",
+                        "example": 150
+                    },
+                    "applications_count": {
+                        "type": "integer",
+                        "example": 25
+                    },
+                    "expires_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "published_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "type": "object"
+            },
+            "Resume": {
+                "title": "Resume",
+                "description": "Resume model",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "title": {
+                        "type": "string",
+                        "example": "Software Developer Resume"
+                    },
+                    "summary": {
+                        "type": "string",
+                        "example": "Experienced software developer..."
+                    },
+                    "personal_info": {
+                        "type": "object"
+                    },
+                    "status": {
+                        "type": "string",
+                        "example": "active"
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "type": "object"
+            },
+            "User": {
+                "title": "User",
+                "description": "User model",
+                "properties": {
+                    "id": {
+                        "type": "integer",
+                        "example": 1
+                    },
+                    "name": {
+                        "type": "string",
+                        "example": "John Doe"
+                    },
+                    "email": {
+                        "type": "string",
+                        "format": "email",
+                        "example": "john@example.com"
+                    },
+                    "role": {
+                        "type": "string",
+                        "example": "customer"
+                    },
+                    "status": {
+                        "type": "boolean",
+                        "example": true
+                    },
+                    "email_verified_at": {
+                        "type": "string",
+                        "format": "date-time",
+                        "nullable": true
+                    },
+                    "created_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    },
+                    "updated_at": {
+                        "type": "string",
+                        "format": "date-time"
+                    }
+                },
+                "type": "object"
+            }
+        },
+        "securitySchemes": {
+            "bearerAuth": {
+                "type": "http",
+                "description": "Enter token with Bearer prefix, e.g. 'Bearer {token}'",
+                "bearerFormat": "JWT",
+                "scheme": "bearer"
+            }
+        }
+    },
+    "tags": [
+        {
+            "name": "Admin Authentication",
+            "description": "Admin authentication endpoints"
+        },
+        {
+            "name": "Customer Authentication",
+            "description": "Customer authentication endpoints"
+        },
+        {
+            "name": "Instructor Authentication",
+            "description": "Instructor authentication endpoints"
+        },
+        {
+            "name": "Vendor Authentication",
+            "description": "Vendor authentication endpoints"
+        },
+        {
+            "name": "Admin Management",
+            "description": "Admin management endpoints"
+        },
+        {
+            "name": "Customer Services",
+            "description": "Customer services endpoints"
+        },
+        {
+            "name": "Instructor Services",
+            "description": "Instructor services endpoints"
+        },
+        {
+            "name": "Vendor Services",
+            "description": "Vendor services endpoints"
+        }
+    ]
+}

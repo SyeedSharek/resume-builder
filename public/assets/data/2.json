@@ -1,0 +1,223 @@
+{
+    "personal_info": {
+        "name": "John Doe",
+        "title": "Senior Software Developer",
+        "summary": "Passionate full-stack developer with 5+ years of experience building scalable web applications and leading development teams.",
+        "profile_image": "https://placehold.co/150x150",
+        "contact": {
+            "email": "john.doe@email.com",
+            "phone": "+8801340424625",
+            "location": "New York, NY",
+            "linkedin": "linkedin.com/in/johndoe",
+            "github": "github.com/johndoe",
+            "website": "www.johndoe.dev"
+        }
+    },
+    "experience": [
+        {
+            "id": 1,
+            "job_title": "Senior Software Developer",
+            "company": "Tech Solutions Inc.",
+            "start_date": "2021",
+            "end_date": "Present",
+            "current": true,
+            "achievements": [
+                "Led development of microservices architecture reducing system latency by 40%",
+                "Mentored 5 junior developers and established coding standards",
+                "Implemented CI/CD pipeline improving deployment efficiency by 60%"
+            ]
+        },
+        {
+            "id": 2,
+            "job_title": "Full Stack Developer",
+            "company": "Digital Innovations Ltd.",
+            "start_date": "2019",
+            "end_date": "2021",
+            "current": false,
+            "achievements": [
+                "Developed responsive web applications using React and Laravel",
+                "Optimized database queries resulting in 50% faster page load times",
+                "Collaborated with UX team to implement modern design patterns"
+            ]
+        },
+        {
+            "id": 3,
+            "job_title": "Junior Developer",
+            "company": "StartupTech Co.",
+            "start_date": "2018",
+            "end_date": "2019",
+            "current": false,
+            "achievements": [
+                "Built RESTful APIs using Node.js and Express",
+                "Contributed to mobile app development using React Native",
+                "Participated in Agile development processes and sprint planning"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "id": 1,
+            "degree": "Bachelor of Computer Science",
+            "institution": "University of Technology",
+            "start_date": "2015",
+            "end_date": "2019",
+            "gpa": "3.8",
+            "honors": "Magna Cum Laude"
+        },
+        {
+            "id": 2,
+            "degree": "AWS Certified Solutions Architect",
+            "institution": "Amazon Web Services",
+            "start_date": "2022",
+            "end_date": "2025",
+            "certification_id": "AWS-CSA-123456"
+        }
+    ],
+    "skills": {
+        "frontend": [
+            {
+                "name": "React",
+                "proficiency": 90
+            },
+            {
+                "name": "Vue.js",
+                "proficiency": 85
+            },
+            {
+                "name": "JavaScript",
+                "proficiency": 95
+            },
+            {
+                "name": "TypeScript",
+                "proficiency": 80
+            },
+            {
+                "name": "HTML/CSS",
+                "proficiency": 90
+            }
+        ],
+        "backend": [
+            {
+                "name": "Laravel",
+                "proficiency": 90
+            },
+            {
+                "name": "Node.js",
+                "proficiency": 85
+            },
+            {
+                "name": "Python",
+                "proficiency": 75
+            },
+            {
+                "name": "PHP",
+                "proficiency": 90
+            },
+            {
+                "name": "MySQL",
+                "proficiency": 85
+            }
+        ],
+        "tools": [
+            {
+                "name": "Docker",
+                "proficiency": 80
+            },
+            {
+                "name": "Git",
+                "proficiency": 95
+            },
+            {
+                "name": "AWS",
+                "proficiency": 75
+            },
+            {
+                "name": "Jenkins",
+                "proficiency": 70
+            }
+        ]
+    },
+    "languages": [
+        {
+            "name": "English",
+            "proficiency": 100,
+            "level": "Native"
+        },
+        {
+            "name": "Spanish",
+            "proficiency": 75,
+            "level": "Conversational"
+        },
+        {
+            "name": "French",
+            "proficiency": 50,
+            "level": "Basic"
+        }
+    ],
+    "projects": [
+        {
+            "id": 1,
+            "name": "E-Commerce Platform",
+            "description": "Full-stack e-commerce solution with payment integration",
+            "technologies": [
+                "Laravel",
+                "Vue.js",
+                "MySQL",
+                "Stripe API"
+            ],
+            "url": "https://github.com/johndoe/ecommerce-platform",
+            "status": "completed"
+        },
+        {
+            "id": 2,
+            "name": "Task Management App",
+            "description": "Real-time collaborative task management application",
+            "technologies": [
+                "React",
+                "Node.js",
+                "Socket.io",
+                "MongoDB"
+            ],
+            "url": "https://github.com/johndoe/task-manager",
+            "status": "ongoing"
+        }
+    ],
+    "certifications": [
+        {
+            "id": 1,
+            "name": "AWS Certified Solutions Architect",
+            "issuer": "Amazon Web Services",
+            "date": "2022",
+            "expiry": "2025",
+            "credential_id": "AWS-CSA-123456"
+        },
+        {
+            "id": 2,
+            "name": "Google Cloud Professional Developer",
+            "issuer": "Google Cloud",
+            "date": "2021",
+            "expiry": "2024",
+            "credential_id": "GCP-PD-789012"
+        }
+    ],
+    "preferences": {
+        "theme": "modern",
+        "primary_color": "#007bff",
+        "show_profile_image": true,
+        "show_projects": true,
+        "show_certifications": true,
+        "sections_order": [
+            "experience",
+            "education",
+            "skills",
+            "projects",
+            "certifications",
+            "languages"
+        ]
+    },
+    "metadata": {
+        "last_updated": "2024-09-08",
+        "version": "1.0",
+        "template": "modern-professional"
+    }
+}

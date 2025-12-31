@@ -1,0 +1,180 @@
+/* Swagger UI CSS - Minimal version for L5-Swagger */
+.swagger-ui {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #3b4151;
+}
+
+.swagger-ui .info {
+  margin: 50px 0;
+}
+
+.swagger-ui .info .title {
+  font-size: 36px;
+  margin: 0;
+  font-weight: 600;
+  color: #3b4151;
+}
+
+.swagger-ui .info .description {
+  font-size: 14px;
+  margin: 20px 0;
+}
+
+.swagger-ui .scheme-container {
+  background: #fff;
+  box-shadow: 0 1px 2px 0 rgba(0,0,0,.15);
+  padding: 30px 0;
+  margin: 50px 0;
+}
+
+.swagger-ui .opblock {
+  margin: 0 0 15px;
+  border: 1px solid #d3d3d3;
+  border-radius: 4px;
+  box-shadow: 0 0 3px rgba(0,0,0,.19);
+}
+
+.swagger-ui .opblock .opblock-summary {
+  padding: 5px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.swagger-ui .opblock.opblock-post {
+  border-color: #49cc90;
+  background: rgba(73,204,144,.1);
+}
+
+.swagger-ui .opblock.opblock-get {
+  border-color: #61affe;
+  background: rgba(97,175,254,.1);
+}
+
+.swagger-ui .opblock.opblock-put {
+  border-color: #fca130;
+  background: rgba(252,161,48,.1);
+}
+
+.swagger-ui .opblock.opblock-delete {
+  border-color: #f93e3e;
+  background: rgba(249,62,62,.1);
+}
+
+.swagger-ui .btn {
+  padding: 5px 23px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.swagger-ui .btn.authorize {
+  background: #49cc90;
+  border-color: #49cc90;
+  color: #fff;
+}
+
+.swagger-ui .btn.execute {
+  background: #4990e2;
+  border-color: #4990e2;
+  color: #fff;
+}
+
+.swagger-ui .parameters {
+  margin: 20px 0;
+}
+
+.swagger-ui .parameter {
+  padding: 10px;
+  border-bottom: 1px solid #ebebeb;
+}
+
+.swagger-ui .parameter .parameter-name {
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.swagger-ui .parameter input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+}
+
+.swagger-ui .responses {
+  margin: 20px 0;
+}
+
+.swagger-ui .response {
+  padding: 10px;
+  border-left: 3px solid #49cc90;
+  margin-bottom: 10px;
+}
+
+.swagger-ui .model {
+  font-family: monospace;
+  background: #41444e;
+  color: #fff;
+  padding: 20px;
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.swagger-ui .topbar {
+  padding: 10px 0;
+  background: #89bf04;
+}
+
+.swagger-ui .topbar .topbar-wrapper {
+  max-width: 1460px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.swagger-ui .topbar .link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.swagger-ui .info .title small {
+  font-size: 10px;
+  position: relative;
+  top: -5px;
+  display: inline-block;
+  margin: 0 0 0 5px;
+  padding: 4px;
+  vertical-align: super;
+  border-radius: 57px;
+  background: #89bf04;
+  color: #fff;
+}
+
+.swagger-ui .loading-container {
+  padding: 40px 0 60px;
+}
+
+.swagger-ui .loading {
+  position: relative;
+}
+
+.swagger-ui .loading:after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 40px;
+  border: 2px solid #3b4151;
+  border-radius: 50%;
+  border-top-color: transparent;
+  animation: spin 1s linear infinite;
+  margin: 20px auto;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,36 @@
+/* Admin Custom Styles */
+.page-header-admin {
+    margin-bottom: 2rem;
+}
+
+.page-title-admin {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.page-subtitle-admin {
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+.card-admin {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.card-header-admin {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+    padding: 1rem 1.25rem;
+}
+
+.card-title-admin {
+    margin-bottom: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.card-body-admin {
+    padding: 1.25rem;
+}
